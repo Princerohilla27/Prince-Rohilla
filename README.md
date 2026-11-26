@@ -11,7 +11,7 @@ I work with data to find insights that support business and financial decisions.
 - 👯 **Open to collaborate on:** Data analysis projects, dashboards and finance-related datasets
 - 💼 **Looking for:** Data Analyst and Financial Analyst opportunities
 - 💬 **Ask me about:** SQL, Excel, data cleaning and dashboarding
-- 📫 **Reach me:** your-email@example.com | [LinkedIn](https://linkedin.com/in/your-username)
+- 📫 **Reach me:** princerohillapro@gmail.com 
 - ⚡ **Fun fact:** I come from a commerce background, so I always ask what decision a number is going to change.
 
 ---
